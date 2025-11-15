@@ -1,0 +1,16 @@
+server:
+  port: 8080
+spring:
+  application:
+    name: MicrosservicosUdemy
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include:
+          - '*'
+
+greeting-service:
+  greeting: "Hola"
+  default-value: "Mundo!"
